@@ -1,0 +1,15 @@
+.idea/**
+dist/
+*.egg-info
+*.class
+__pycache__/
+build/
+
+# Project-specific
+textworld_express/version.py
+simulator/project/build.properties
+simulator/project/project/
+simulator/project/target/
+simulator/target/
+simulator/project
+precrawledpaths/
